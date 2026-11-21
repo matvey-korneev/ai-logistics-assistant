@@ -62,7 +62,6 @@ logistics_assistant/
   reports.py                   CSV/XLSX exports
 tests/                         Automated checks
 docs/ARCHITECTURE.md           Module and data-flow overview
-docs/PROJECT_WALKTHROUGH_RU.md Russian learning guide and interview prep
 .github/workflows/tests.yml    Python 3.12 CI
 ```
 
