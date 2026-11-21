@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+*.sqlite3
+*.db
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# Personal interview-preparation files
+docs/*.docx
+docs/~$*.docx
+docs/PROJECT_WALKTHROUGH_RU.md
