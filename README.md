@@ -4,6 +4,10 @@ An independent, portfolio learning project for delivery monitoring and logistics
 
 The Streamlit app accepts delivery tables in CSV and XLSX formats, validates and normalizes their columns, computes delivery status and delay metrics, and provides driver/city reports with Excel and CSV downloads. A seeded synthetic dataset makes the dashboard usable without customer information.
 
+## Portfolio demo: reporting agent
+
+The [standalone reporting agent](portfolio/reporting_agent/README.md) demonstrates Russian-language report requests, follow-up filters, sales and delivery metrics, and scheduled local text exports using fictional data. It runs independently of the Streamlit dashboard.
+
 ## Features
 
 - CSV and XLSX upload with English and Russian column aliases.
